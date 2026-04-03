@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weather App</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    text-align: center;
+    margin: 0;
+}
+.container {
+    margin-top: 100px;
+}
+h1 {
+    font-size: 40px;
+}
+.search-box {
+    margin: 20px;
+}
+input {
+    padding: 10px;
+    width: 220px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+}
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    background: #ff9800;
+    color: white;
+    cursor: pointer;
+}
+button:hover {
+    background: #e68900;
+}
+.weather-box {
+    margin-top: 20px;
+    font-size: 18px;
+    display: none;
+    background: rgba(255,255,255,0.1);
+    padding: 20px;
+    border-radius: 12px;
+    width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+}
+</style>
+</head>
+<body>
+<div class="container">
+    <h1> Weather App</h1>
+    <div class="search-box">
+        <input type="text" id="city" placeholder="Enter city name">
+        <button onclick="getWeather()">Search</button>
+    </div>
+    <div class="weather-box" id="weatherBox">
+        <h2 id="cityName"></h2>
+        <p id="temp"></p>
+        <p id="desc"></p>
+        <p id="humidity"></p>
+        <p id="wind"></p>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
